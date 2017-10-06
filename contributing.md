@@ -1,4 +1,4 @@
-We are looking for new data sets. Please read the following and consider contributing data
+We are looking for new data sets. Please read the following and consider contributing data.
 
 # Types of systems
 The ideal set of files would be something like the Gromacs dataset for alchemtest http://alchemtest.readthedocs.io/en/latest/gmx.html : benzene in water for 1.. 10 ns per window, with dH/dlambda saved every 10 ps. For Gromacs we tend to put each lambda in a separate directory (see https://github.com/alchemistry/alchemtest/tree/master/src/alchemtest/gmx/benzene ) but you should provide files that are typical of how Amber is run.
