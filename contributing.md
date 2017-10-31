@@ -12,4 +12,6 @@ Add
 Comments on what to look out for in the output files (knowing what is what in the files helps). If you have links to where the format is defined, please let us know.
 
 # Licensing
-Finally, because we want to make the data part of the actual tests that are run every time when new code is committed to the repository, we would need the data to be made available under an open license (compatible with BSD-3-clause, such as donate as public domain or CC0 or CC-BY). The dataset will carry the license and your authorship (the existing gmx dataset is public domain).
+Finally, because we want to make the data part of the actual tests that are run every time when new code is committed to the repository, we would need the data to be made available under an [open license](http://opendefinition.org/licenses/#recommended-conformant-licenses) (preferrable [CC0](https://creativecommons.org/publicdomain/zero/1.0/) (public domain) or [CC-BY](http://opendefinition.org/licenses/cc-by/) (attribution required)). The dataset will carry the license and your authorship.
+
+For example, the gmx dataset is public domain via CC0.
